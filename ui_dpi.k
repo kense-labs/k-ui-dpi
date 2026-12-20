@@ -1,7 +1,7 @@
 namespace ui_dpi;
 
 import std;
-import .internal.core;
+import .internal.ui_dpi_core;
 
 struct DpiResult {
     ok:           bool = false,
@@ -25,9 +25,9 @@ fn to_pixels(logical_dp: i64, scale_pct: i64, snap_ceil: bool) -> DpiResult {
         return DpiResult { ok: false, rc: 2, .. };
     }
     let px = if snap_ceil {
-        core::ceil_scale(logical_dp, scale_pct)
+        ui_dpi_core::ceil_scale(logical_dp, scale_pct)
     } else {
-        core::round_scale(logical_dp, scale_pct)
+        ui_dpi_core::round_scale(logical_dp, scale_pct)
     };
     let back = (px * 100) / scale_pct;
     return DpiResult { ok: true, rc: 0, physical_px: px, roundtrip_dp: back };
