@@ -1,6 +1,6 @@
 # k-ui-dpi
 
-K1206 · 高分屏换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1206 · 高分屏换算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 高分屏逻辑点与物理像素双向换算引擎，采用定点数缩放因子（百分制）对齐像素网格并拒绝非法缩放比。
 
@@ -11,7 +11,7 @@ K1206 · 高分屏换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ui_dpi;`：
 
 ```sh
-k add kense-labs/k-ui-dpi --version "^0.1.0"
+k add kense-labs/k-ui-dpi --version "^0.1.1"
 k lock
 k audit
 ```
