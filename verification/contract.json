@@ -3,6 +3,6 @@
   "domain": "缩放因子、逻辑尺寸与对齐模式共 48 组 HiDPI 换算验证。",
   "mutant": [
     "    if scale_pct < 50 || scale_pct > 400 {",
-    "    if scale_pct < 0 || scale_pct > 400 {"
+    "    if scale_pct < 10 || scale_pct > 400 {"
   ]
 }
